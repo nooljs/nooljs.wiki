@@ -10,7 +10,17 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 
 ## API Document
 
+### Folder Structure
+    config -- Configuration folder
+    layout - Contains all the layout files
+    public -- Public files ( js, image)
+    server -- All the server side JavaScript files 
+    servermethod -- Put all the server methods here 
+
 ### Template
+
+
+ 
 
 ### Configuration
 
@@ -22,7 +32,5 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 
 ### WebSocket/ Express
 ### Permission
-
-
 
 
