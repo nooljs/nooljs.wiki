@@ -31,9 +31,9 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 ```
 
  The layout file contains three parts : 
-   nl-template - Html template for the module
-   nl-server-script -  Sever side javascript code for this module
-  nl-client-script - Client side javascript code for this module
+*    nl-template - Html template for the module
+*    nl-server-script -  Sever side javascript code for this module
+*   nl-client-script - Client side javascript code for this module
 
 
 ### nl-template
