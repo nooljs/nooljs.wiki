@@ -11,11 +11,11 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 ## API Document
 
 ### Folder Structure
-    config -- Configuration folder
-    layout - Contains all the layout files
-    public -- Public files ( js, image)
-    server -- All the server side JavaScript files 
-    servermethod -- Put all the server methods here 
+    * config -- Configuration folder
+*     layout - Contains all the layout files
+*     public -- Public files ( js, image)
+*     server -- All the server side JavaScript files 
+*     servermethod -- Put all the server methods here 
 
 ### Layout
     The Layout is heart of the nooljs project.  Each page/module of the application can be defined as layout.
@@ -29,7 +29,18 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 <nl-client-script>
 
 ```
+
  The layout file contains three parts : 
+   nl-template - Html template for the module
+   nl-server-script -  Sever side javascript code for this module
+  nl-client-script - Client side javascript code for this module
+
+
+### nl-template
+    nl-template contains all the html for the given module.
+    It can be easily injected into html page or layout file.
+
+  
 ```
 <nl-template id="store-edit-template" nl-permission="store-edit" nl-parent="main-content" >
 <button class="button button-block button-positive"  id="item-edit-back"
@@ -94,4 +105,3 @@ Support multiple  data connections ms-sql, mysql, json file, ....
 
 ### WebSocket/ Express
 ### Permission
-
