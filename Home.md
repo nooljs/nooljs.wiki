@@ -18,9 +18,9 @@ Support multiple  data connections ms-sql, mysql, json file, ....
     servermethod -- Put all the server methods here 
 
 ### Layout
-
     The Layout is heart of the nooljs project.  Each page/module of the application can be defined as layout.
     It should be keep inside the layout folder.
+
 ```
  <nl-template id="store-edit-template" nl-permission="store-edit" nl-parent="main-content" >
  </nl-template>
