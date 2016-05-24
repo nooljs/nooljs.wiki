@@ -1,12 +1,34 @@
 # Welcome to the nooljs wiki!
 
-## Coming soon........
-Full stack JavaScript framework  built using  famous open sources libraries.. Nodejs, Anjularjs, expressjs, npm, socket-io.  
-Support multiple  data connections ms-sql, mysql, json file, ....
-
 ## Introduction
 
+Full stack JavaScript framework  built using  the famous open sources libraries.. Nodejs, Anjularjs, expressjs, npm, socket-io.  
+* Easy to build complex data driven JavaScript applications  with minimum coding.
+* Support multiple  data connections suck as ms-sql, MySQL, PostgreSQL, and Mondodb.
+* Real time framework build top of Express-js and socket-io 
+* The client side is powered by  the Anjularjs. The layout can be build using the Anjularjs tags and elements.
+* Modularized layout to simplify the comlex web pages.
+* Can be mixed both Express-js and socket-io
+
 ## Quick Start
+  1. Install nooljs with npm
+
+   `$ npm install nooljs -g`
+
+  2. Create new nooljs project by running command
+   `$ nooljs`
+    It will ask project name. enter the project name( example testprj). It will create new folder for the project and sample application.
+  3. Go the new  project folder
+
+   `$ cd testproj`
+
+  4. Update the npm dependency packages
+
+   `npm  update`
+
+  5. Run the application
+
+   `node app.js`
 
 ## API Document
 
