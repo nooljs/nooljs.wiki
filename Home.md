@@ -31,6 +31,7 @@ Full stack JavaScript framework  built using  the famous open sources libraries.
    `node app.js`
 
 ## API Document
+ For the full document  please visit http://nooljs.github.io/nooljs/
 
 ### Folder Structure
     * config -- Configuration folder
