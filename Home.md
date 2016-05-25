@@ -1,4 +1,4 @@
-# Welcome to the nooljs wiki!
+# Welcome to the nooljs wiki! ( Beta)
 
 ## Introduction
 
@@ -35,10 +35,10 @@ Full stack JavaScript framework  built using  the famous open sources libraries.
 
 ### Folder Structure
     * config -- Configuration folder
-*     layout - Contains all the layout files
-*     public -- Public files ( js, image)
-*     server -- All the server side JavaScript files 
-*     servermethod -- Put all the server methods here 
+    * layout - Contains all the layout files
+    * public -- Public files ( js, image)
+    * server -- All the server side JavaScript files 
+    * servermethod -- Put all the server methods here 
 
 ### Layout
     The Layout is heart of the nooljs project.  Each page/module of the application can be defined as layout.
