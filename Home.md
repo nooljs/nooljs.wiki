@@ -41,7 +41,7 @@ Full stack JavaScript framework  built using  the famous open sources libraries.
     * servermethod -- Put all the server methods here 
 
 ### Layout
-    The Layout is heart of the nooljs project.  Each page/module of the application can be defined as layout.
+The Layout is heart of the nooljs project.  Each page/module of the application can be defined as layout.
     It should be keep inside the layout folder.
 
 ```
